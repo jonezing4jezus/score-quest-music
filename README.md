@@ -82,7 +82,7 @@ Background music and sounds streamed by Tristan's Score Quest (a private family 
   trimmed, mixed to mono and normalized from these CC0 recordings on Freesound:
   - Minecraft (`ui-minecraft.mp3`):
     - tap: "Wooden Click" by BenjaminNelan (CC0), https://freesound.org/s/321083/
-    - open: "chest openning crack" by ssierra1202 (CC0), https://freesound.org/s/391947/
+    - open: "Page Flip" by qubodup (CC0), https://freesound.org/s/442858/ (the old chest creak, "chest openning crack" by ssierra1202 (CC0), https://freesound.org/s/391947/, still sits unused in the file)
     - friend: "Pop sound" by deraj (CC0), https://freesound.org/s/202230/
     - trouble: "Poof of Smoke" by Planman (CC0), https://freesound.org/s/208111/
     - cheer: "correct" by ertfelda (CC0), https://freesound.org/s/243701/
