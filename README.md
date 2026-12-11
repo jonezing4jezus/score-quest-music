@@ -125,3 +125,7 @@ Background music and sounds streamed by Tristan's Score Quest (a private family 
 
 ## Theme images
 `img/themes/<theme>/*.webp` (sharks, dinos, trucks, aliens): generated with Midjourney for Score Quest (mascots, bosses, icons, banner and ground strip), cut out and converted to webp.
+## Star Hopper zone sounds
+`hopper-sfx.mp3`: trimmed and faded, packed into one sprite.
+  - swell: "Deep Bass Transition SFX" by HarmonicMess (CC0), https://freesound.org/s/826460/
+  - whoosh: "Whoosh Sci-Fi Resonant" by Qvantor (CC0), https://freesound.org/s/877982/
