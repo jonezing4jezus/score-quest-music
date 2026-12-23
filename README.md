@@ -129,3 +129,8 @@ Background music and sounds streamed by Tristan's Score Quest (a private family 
 `hopper-sfx.mp3`: trimmed and faded, packed into one sprite.
   - swell: "Deep Bass Transition SFX" by HarmonicMess (CC0), https://freesound.org/s/826460/
   - whoosh: "Whoosh Sci-Fi Resonant" by Qvantor (CC0), https://freesound.org/s/877982/
+
+`hopper-sfx-v2.mp3`: the same swell and whoosh at the same times, plus Star Hopper's gentler everyday sounds, generated
+with ElevenLabs Sound Effects (v3) for this game: a looping trowel scrape for digging (low-passed and softened), a crystal
+pickup, a wooden knock for building, a distant rockfall for hazards, a warm marimba reward chime, lift-off and landing.
+The original `hopper-sfx.mp3` stays for older copies of the page.
