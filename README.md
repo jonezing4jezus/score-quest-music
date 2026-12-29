@@ -138,4 +138,5 @@ The original `hopper-sfx.mp3` stays for older copies of the page.
 ## Numbermancer sounds
 Generated with ElevenLabs for this game, then trimmed, levelled and packed.
 - `nm-map.mp3`, `nm-fight.mp3`, `nm-boss.mp3`: ElevenLabs Music v2.5 (steampunk, music box, clockwork, low brass), extended by repeating whole bars with short crossfades.
+- `nm-map-2/3.mp3`, `nm-fight-2/3.mp3`, `nm-boss-2/3.mp3`: the same recipe for the Glass Gardens (marimba, harp, flute; a clockwork waltz for Madame Multiple) and the Midnight Observatory (celesta, cello, harp; organ and clock strikes for the Null King).
 - `nm-sfx.mp3`: 16 effects from ElevenLabs Sound Effects v3 in one file; the times are in Numbermancer's `ui.js`.
