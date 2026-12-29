@@ -134,3 +134,8 @@ Background music and sounds streamed by Tristan's Score Quest (a private family 
 with ElevenLabs Sound Effects (v3) for this game: a looping trowel scrape for digging (low-passed and softened), a crystal
 pickup, a wooden knock for building, a distant rockfall for hazards, a warm marimba reward chime, lift-off and landing.
 The original `hopper-sfx.mp3` stays for older copies of the page.
+
+## Numbermancer sounds
+Generated with ElevenLabs for this game, then trimmed, levelled and packed.
+- `nm-map.mp3`, `nm-fight.mp3`, `nm-boss.mp3`: ElevenLabs Music v2.5 (steampunk, music box, clockwork, low brass), extended by repeating whole bars with short crossfades.
+- `nm-sfx.mp3`: 16 effects from ElevenLabs Sound Effects v3 in one file; the times are in Numbermancer's `ui.js`.
